@@ -2,7 +2,7 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const usd = (v) =>
-  v == null ? "n/a" : v >= 1 ? v.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 }) : `$${Number(v).toPrecision(4)}`;
+  v == null ? "n/a" : v >= 1 || v === 0 ? v.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 }) : `$${Number(v).toPrecision(4)}`;
 const num = (v) => (v == null ? "n/a" : v.toLocaleString("en-US", { maximumFractionDigits: v >= 100 ? 0 : 4 }));
 const short = (k) => `${k.slice(0, 4)}…${k.slice(-4)}`;
 const when = (iso) => new Date(iso).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
@@ -261,6 +261,7 @@ async function renderPolicy() {
 // ---------- payslip page ----------
 async function renderSlip(runId, i) {
   $("app").classList.add("hidden");
+  document.body.classList.add("slip");
   $("slipPage").classList.remove("hidden");
   try {
     const s = await api(`/api/slip/${runId}/${i}`);

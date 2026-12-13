@@ -1,6 +1,6 @@
 // Keeps the app shell available offline so it opens from the home screen. API calls always go to the network.
-const SHELL = "payday-shell-v1";
-const FILES = ["/", "/index.html", "/app.js", "/style.css", "/manifest.webmanifest", "/icon-192.png"];
+const SHELL = "payday-shell-v2";
+const FILES = ["/", "/index.html", "/app.js", "/style.css", "/bags.js", "/manifest.webmanifest", "/icon-192.png"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES))));
 self.addEventListener("activate", (e) =>
   e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== SHELL).map((k) => caches.delete(k))))),
