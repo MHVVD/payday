@@ -71,6 +71,21 @@ Without Docker: `npm ci`, then the same commands with `npm run ...` instead of `
 
 Phantom on a phone needs the web app on HTTPS (any tunnel or host). On a computer, `localhost` works.
 
+### Deploy (Fly.io)
+
+`fly.toml` runs one always-on machine (web app, scheduler and Telegram bot) with a volume for `data/`.
+
+```bash
+fly apps create <your-app>                       # and set app = "<your-app>" in fly.toml
+fly volumes create payday_data --region lhr --size 1
+fly secrets import < .env                        # set PUBLIC_URL=https://<your-app>.fly.dev and MULTISIG_ADDRESS (from data/devnet.json)
+fly deploy
+for f in data/*.json; do fly ssh sftp put "$f" "/app/data/$(basename "$f")"; done
+fly machine restart                              # picks up the agent key
+```
+
+Stop any local copy (`docker compose stop`) first: two copies would run two schedulers and two Telegram bots.
+
 ### Configure
 
 - `config/payroll.json`: team name, schedule (`weekday` 0–6, `hour_utc`), and lines.

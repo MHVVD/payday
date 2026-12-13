@@ -1,0 +1,26 @@
+# Fly.io deployment: one always-on machine (web app + scheduler + Telegram bot)
+# with a volume for data/ (agent key, devnet addresses, pay runs). Secrets come from .env via `fly secrets import`.
+app = "payday-mhvvd"
+primary_region = "lhr"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  WEB_PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  # The scheduler and the Telegram bot must keep running, so the machine never sleeps.
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+[[mounts]]
+  source = "payday_data"
+  destination = "/app/data"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

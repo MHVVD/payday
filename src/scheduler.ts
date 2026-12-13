@@ -11,7 +11,8 @@ import type { Store } from "./store.js";
 export function startScheduler(cfg: Config, agent: PaydayAgent, store: Store, notify: (run: Run) => Promise<void>) {
   let busy = false;
   const tick = async () => {
-    if (busy) return;
+    // No agent key yet (e.g. a fresh server before data/ is copied over): nothing can be paid.
+    if (busy || !agent.agentAddress) return;
     busy = true;
     try {
       const last = store.lastLiveRun();
