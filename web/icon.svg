@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFF4D6"/>
+  <g transform="translate(96 74) scale(3.2)">
+    <path d="M37 31 L27 13 Q36 17 42 19 L50 6 L58 19 Q64 17 73 13 L63 31 Z" fill="#35B26B"/>
+    <path d="M50 29 C25 29 7 57 9 81 C11 101 30 108 50 108 C70 108 89 101 91 81 C93 57 75 29 50 29 Z" fill="#35B26B"/>
+    <path d="M22 60 Q26 46 36 40" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" fill="none" opacity=".35"/>
+    <path d="M33 30 Q50 39 67 30 Q70 35 65 39 Q50 46 35 39 Q30 35 33 30 Z" fill="#1F8549"/>
+    <ellipse cx="38" cy="63" rx="8.5" ry="11" fill="#ffffff"/>
+    <ellipse cx="62" cy="63" rx="8.5" ry="11" fill="#ffffff"/>
+    <circle cx="40" cy="61" r="5" fill="#141414"/>
+    <circle cx="64" cy="61" r="5" fill="#141414"/>
+    <circle cx="41.6" cy="59.4" r="1.6" fill="#ffffff"/>
+    <circle cx="65.6" cy="59.4" r="1.6" fill="#ffffff"/>
+    <path d="M44 79 Q50 84 56 79" stroke="#1F8549" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M50 87 v17 M55.5 90 Q55 87.5 50 87.5 Q44.5 87.5 44.5 91.2 Q44.5 94.8 50 95.5 Q55.5 96.2 55.5 100 Q55.5 103.5 50 103.5 Q45 103.5 44.5 101" stroke="#1F8549" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
