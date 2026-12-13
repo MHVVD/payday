@@ -12,7 +12,7 @@ WORKDIR /app
 ENV NODE_ENV=production
 COPY package.json package-lock.json ./
 # tsx stays installed so `docker compose run --rm payday npm run setup:devnet` works in the same image
-RUN npm ci
+RUN npm ci --include=dev
 COPY --from=build /app/dist ./dist
 COPY src ./src
 COPY scripts ./scripts

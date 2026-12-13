@@ -16,6 +16,9 @@ const Env = z.object({
   PUBLIC_URL: z.string().default("http://localhost:8080"),
   /** How often the agent checks whether payday is due or a held payment can go out. */
   CHECK_INTERVAL_MIN: z.coerce.number().default(15),
+  /** Claude writes the run summary when this is set (takes priority over LLM_BASE_URL). */
+  ANTHROPIC_API_KEY: z.string().default(""),
+  ANTHROPIC_MODEL: z.string().default("claude-opus-5-5"),
   LLM_BASE_URL: z.string().default(""),
   LLM_API_KEY: z.string().default(""),
   LLM_MODEL: z.string().default(""),
