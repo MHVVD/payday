@@ -29,11 +29,23 @@ For each payroll line (`name`, `wallet`, `usd`, `token`):
 
 ## Screenshots
 
-<!-- Replace with your own after the devnet run -->
-1. `docs/screenshot-run.png`: a pay run with one line held because of a pump
-2. `docs/screenshot-payslip.png`: a contributor's payslip with evidence and the NGN value
-3. `docs/screenshot-approve.png`: approving a payroll proposal in Phantom
-4. `docs/screenshot-replay.png`: a replay of a real past pump
+All four are from the live devnet deployment, priced with real Coingecko data.
+
+**A pay run.** The agent paid three small lines itself, inside its Squads spending limit. Tunde's $900 is above the limit, so it became a proposal waiting for members.
+
+![A pay run: Ada, Chioma and You paid by the agent, Tunde waiting for members](docs/screenshot-run.png)
+
+**A payslip** with the fair price, every check it passed, the Solana transaction and the value in naira.
+
+<p align="center"><img src="docs/screenshot-payslip.png" alt="Ada's payslip: 63,518,366 BONK, about 165,180 NGN, with the checks behind the price" width="360"></p>
+
+**Approvals.** Payouts above the agent's limit wait here for members to approve and execute with their own wallets (Phantom). The app signs nothing.
+
+![The Approvals tab with a Squads payout proposal for Tunde](docs/screenshot-approve.png)
+
+**A replay of a real pump.** On Dec 7 at 08:00 UTC, BONK traded 6.2% above its 24-hour average. A naive payroll would have paid 94% of what was earned; Payday prices at the fair price instead.
+
+![Replay of BONK on Dec 7: naive payroll pays 94% of what was earned, Payday pays at the fair price](docs/screenshot-replay.png)
 
 ## Run it
 
