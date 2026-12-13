@@ -6,3 +6,4 @@ data/*
 config/payroll.json
 config/policy.json
 config/price-map.json
+docs/SHOT-LIST.md
