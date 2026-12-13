@@ -39,9 +39,9 @@ All four are from the live devnet deployment, priced with real Coingecko data.
 
 <p align="center"><img src="docs/screenshot-payslip.png" alt="Ada's payslip: 63,518,366 BONK, about 165,180 NGN, with the checks behind the price" width="360"></p>
 
-**Approvals.** Payouts above the agent's limit wait here for members to approve and execute with their own wallets (Phantom). The app signs nothing.
+**Approved in Phantom.** Payouts above the agent's limit wait for members. Two members approved Tunde's $900 with their own Phantom wallets, then one pressed Pay now: proposal #2 executed on Solana. The app signs nothing.
 
-![The Approvals tab with a Squads payout proposal for Tunde](docs/screenshot-approve.png)
+<p align="center"><img src="docs/screenshot-approve.png" alt="Payout #2 executed after 2 of 2 approvals in Phantom" width="360"></p>
 
 **A replay of a real pump.** On Dec 7 at 08:00 UTC, BONK traded 6.2% above its 24-hour average. A naive payroll would have paid 94% of what was earned; Payday prices at the fair price instead.
 
