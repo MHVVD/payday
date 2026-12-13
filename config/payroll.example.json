@@ -1,0 +1,10 @@
+{
+  "_note": "Who gets paid, how many US dollars, and in which token. setup:devnet writes config/payroll.json with demo wallets.",
+  "team": "Demo DAO",
+  "schedule": { "weekday": 5, "hour_utc": 11 },
+  "lines": [
+    { "name": "Ada", "role": "Designer", "wallet": "11111111111111111111111111111111", "usd": 120, "token": "BONK" },
+    { "name": "Chioma", "role": "Writer", "wallet": "11111111111111111111111111111111", "usd": 180, "token": "WIF" },
+    { "name": "Tunde", "role": "Developer", "wallet": "11111111111111111111111111111111", "usd": 900, "token": "JUP" }
+  ]
+}

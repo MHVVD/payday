@@ -1,0 +1,13 @@
+{
+  "_note": "The team's pay rules. Copy to config/policy.json to change them. Every threshold is checked against Coingecko data before money moves.",
+  "vwap_hours": 24,
+  "max_divergence_pct": 12,
+  "max_move_1h_pct": 15,
+  "max_buyer_share_pct": 50,
+  "max_sell_impact_pct": 3,
+  "min_pool_reserve_usd": 25000,
+  "thin_fallback": "usdc",
+  "max_hold_hours": 24,
+  "autopay_max_usd": 250,
+  "max_drift_pct": 5
+}

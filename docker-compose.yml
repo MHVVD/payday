@@ -1,0 +1,10 @@
+services:
+  payday:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    ports:
+      - "8080:8080"           # the web app
+    volumes:
+      - ./data:/app/data      # agent key, devnet addresses, pay runs
+      - ./config:/app/config  # payroll.json, policy.json, price-map.json

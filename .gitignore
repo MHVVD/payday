@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/*
+!data/.gitkeep
+config/payroll.json
+config/policy.json
+config/price-map.json

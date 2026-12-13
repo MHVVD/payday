@@ -1,0 +1,10 @@
+{
+  "_note": "Devnet mock mints are priced as the mainnet token they stand for. setup:devnet writes the real devnet mints into config/price-map.json.",
+  "tokens": [
+    { "symbol": "SOL",  "devnetMint": "native", "mainnetMint": "So11111111111111111111111111111111111111112", "decimals": 9, "stable": false },
+    { "symbol": "USDC", "devnetMint": "", "mainnetMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "decimals": 6, "stable": true },
+    { "symbol": "BONK", "devnetMint": "", "mainnetMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263", "decimals": 5, "stable": false },
+    { "symbol": "JUP",  "devnetMint": "", "mainnetMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", "decimals": 6, "stable": false },
+    { "symbol": "WIF",  "devnetMint": "", "mainnetMint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm", "decimals": 6, "stable": false }
+  ]
+}

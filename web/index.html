@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Payday</title>
+  <meta name="description" content="Payroll in Solana tokens, at a fair price, from your Squads treasury." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Payday" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">
+      <img src="/icon-192.png" alt="" width="34" height="34" />
+      <div>
+        <h1>Payday</h1>
+        <p class="muted small" id="team">Payroll in tokens, at a fair price</p>
+      </div>
+    </a>
+    <button id="wallet" class="btn">Connect wallet</button>
+  </header>
+  <div id="walletNote" class="note hidden"></div>
+
+  <div id="app">
+    <nav>
+      <button data-tab="payday" class="active">Payday</button>
+      <button data-tab="approvals">Approvals <span id="pendingBadge" class="badge hidden"></span></button>
+      <button data-tab="treasury">Treasury</button>
+      <button data-tab="policy">Policy</button>
+    </nav>
+    <main>
+      <section id="payday" class="tab">
+        <div class="actions top">
+          <button id="previewBtn" class="btn secondary">Preview payday now</button>
+          <select id="runPicker" class="picker"></select>
+          <button id="replayBtn" class="btn secondary">Replay a real pump</button>
+          <select id="replayToken" class="picker"></select>
+        </div>
+        <div id="runView"><p class="muted">Loading…</p></div>
+      </section>
+      <section id="approvals" class="tab hidden">
+        <p class="muted small">Payouts above the agent's limit wait here. Approve with your own wallet; nothing is signed by this app.</p>
+        <div id="proposalList"></div>
+      </section>
+      <section id="treasury" class="tab hidden"><div id="treasuryView"></div></section>
+      <section id="policy" class="tab hidden"><div id="policyView"></div></section>
+    </main>
+  </div>
+
+  <main id="slipPage" class="hidden"></main>
+
+  <footer>
+    <span>Data by Coingecko API</span>
+    <span id="refreshed" class="muted"></span>
+  </footer>
+
+  <script src="/vendor/web3.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
